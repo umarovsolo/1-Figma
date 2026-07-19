@@ -1,0 +1,411 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* header start */
+.header {
+    background-color: #232122;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-img {}
+
+.header-search {}
+
+.header-input {
+    width: 300px;
+    height: 42px;
+    background-color: #232122;
+    border: 1px solid #FFFFFF;
+    border-radius: 50px;
+}
+
+.fa-solid {
+    color: #FFFFFF;
+}
+
+.fa-magnifying-glass {
+    position: relative;
+    right: 40px;
+}
+
+.header-lists {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.header-list {
+    color: #FFFFFF;
+    font-family: Inter;
+}
+
+.header-btn {
+    padding: 10px 35px;
+    border-radius: 38px;
+    outline: none;
+    border: 1px solid #B31217;
+    background-color: #232122;
+    color: #FFFFFF;
+    font-family: Inter;
+}
+
+.header-global {}
+
+.fa-globe {}
+
+.header-select {
+    background-color: #232122;
+    color: #FFFFFF;
+    border: none;
+    outline: none;
+    font-family: Inter;
+}
+
+.header-option {}
+
+/* header end */
+
+/* nav start */
+.nav {
+    background-color: black;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.container {}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.nav-selects {
+    display: flex;
+    gap: 60px;
+}
+
+.nav-select {
+    background-color: black;
+    width: 181px;
+    height: 19px;
+    color: #FFFFFF;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.nav-option {}
+
+.nav-btn {
+    padding: 10px 30px;
+    border-radius: 30px;
+    border: none;
+    color: #FFFFFF;
+    cursor: pointer;
+    background-color: #B31217;
+}
+
+/* nav end */
+
+/* main start */
+.main {}
+
+/* brannor start */
+.brannor {
+    background-color: #232122;
+}
+
+.container {}
+
+.brannor-container {}
+
+.brannor-lr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brannor-left {}
+
+.brannor-title {
+    font-family: Inter;
+    font-size: 50px;
+    color: #FFFFFF;
+}
+
+.brannor-span {
+    color: #EC1C24;
+}
+
+.brannor-text {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    padding-bottom: 35px;
+}
+
+.brannor-btn {
+    font-family: Inter;
+    padding: 15px 15px;
+    border-radius: 43px;
+    background-color: #EC1C24;
+    border: none;
+    color: #FFFFFF;
+}
+
+.brannor-right {}
+
+.brannor-img {
+    width: 700px;
+}
+
+/* brannor end */
+
+/* product start */
+.product {
+    background: radial-gradient(circle, rgba(97, 28, 28, 1) 0%, rgba(0, 0, 0, 1) 61%);
+}
+
+.container {}
+
+.product-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-left {}
+
+.product-title {
+    font-family: Inter;
+    color: #B31217;
+    font-weight: 400;
+    font-size: 32px;
+    padding-bottom: 40px;
+}
+
+.product-text {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 42px;
+    color: #FFFFFF;
+    padding-bottom: 30px;
+}
+
+.product-btns {}
+
+.product-btn {
+    padding: 10px;
+    border-radius: 43px;
+    border: 1px solid #B31217;
+    background-color: #000;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.product-btns-two {
+    display: flex;
+    gap: 20px;
+}
+
+.product-right {}
+
+.product-img {
+    width: 635px;
+}
+
+/* product end */
+
+/* info start */
+.info {
+    height: 680px;
+    background: no-repeat center url("img/Rectangle\ 187.png");
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.container {}
+
+.info-container {}
+
+.info-top {}
+
+.info-title {
+    font-family: Inter;
+    color: #B31217;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 120%;
+    margin-bottom: 40px;
+}
+
+.info-top-text {
+    font-family: Inter;
+    width: 544px;
+    font-weight: 400;
+    font-size: 42px;
+    line-height: 120%;
+    color: #FFFFFF;
+    margin-bottom: 50px;
+}
+
+.info-btn {
+    font-family: Inter;
+    font-weight: 400;
+    padding: 9px 64px;
+    background-color: #E52D27;
+    color: #FFFFFF;
+    border-radius: 32px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 67px;
+}
+
+.info-bottom {}
+
+.info-icons {
+    display: flex;
+    gap: 83px;
+}
+
+.info-icon {
+    margin-bottom: 55px;
+}
+
+.info-img {}
+
+.info-bottom-text {
+    width: 257px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 120%;
+    color: #FFFFFF;
+    font-family: Inter;
+}
+
+/* info end */
+
+/* material start */
+.material {
+    background-color: #0E0E0E;
+    padding-top: 103px;
+    padding-bottom: 100px;
+}
+
+.container {}
+
+.material-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 188px;
+}
+
+.material-left {}
+
+.material-img {
+    width: 400px;
+}
+
+.material-right {}
+
+.material-title {
+    color: #B31217;
+    font-weight: 400;
+    width: 350px;
+    height: 76px;
+    font-size: 32px;
+    padding-bottom: 100px;
+}
+
+.title {
+    width: 186px;
+    height: 28px;
+    font-weight: 400;
+    font-size: 24px;
+    color: #FFFFFF;
+    padding-bottom: 40px;
+    font-family: Inter
+}
+
+.material-text {
+    width: 569px;
+    height: 116px;
+    font-weight: 400;
+    font-size: 24px;
+    color: #FFFFFF;
+    font-family: Inter;
+}
+
+/* material end */
+
+/* main end */
+
+/* footer start */
+.footer {
+    background-color: black;
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+
+.container {}
+
+.footer-container {}
+
+.footer-top {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-img {
+    width: 421px;
+}
+
+.footer-underline {
+    display: flex;
+    padding-right: 300px;
+    width: 889px;
+    height: 1px;
+    background-color: #FFFFFF;
+    border: 1px;
+    margin-top: 22px;
+    margin-bottom: 30px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-lists {
+    display: flex;
+    gap: 104px;
+    color: #FFFFFF;
+    font-family: Inter;
+    list-style: none;
+}
+
+.footer-list {}
+
+/* footer end */
